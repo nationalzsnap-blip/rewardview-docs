@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nationalzsnap-blip.github.io/rewardview-docs/sitemap.xml
